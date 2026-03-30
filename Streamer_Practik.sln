@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Streamer_Practik", "Streamer_Practik\Streamer_Practik.csproj", "{4A92EE90-CF9E-4397-80B4-428601E01D51}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4A92EE90-CF9E-4397-80B4-428601E01D51}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A92EE90-CF9E-4397-80B4-428601E01D51}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A92EE90-CF9E-4397-80B4-428601E01D51}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A92EE90-CF9E-4397-80B4-428601E01D51}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {22AD7CAC-F242-4356-9E86-AC72FDA018D0}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,15 @@
+D:\C#\Developer_priloj\StreamerAndBufer\Streamer_Practik\Streamer_Practik\bin\Debug\net8.0\Streamer_Practik.exe
+D:\C#\Developer_priloj\StreamerAndBufer\Streamer_Practik\Streamer_Practik\bin\Debug\net8.0\Streamer_Practik.deps.json
+D:\C#\Developer_priloj\StreamerAndBufer\Streamer_Practik\Streamer_Practik\bin\Debug\net8.0\Streamer_Practik.runtimeconfig.json
+D:\C#\Developer_priloj\StreamerAndBufer\Streamer_Practik\Streamer_Practik\bin\Debug\net8.0\Streamer_Practik.dll
+D:\C#\Developer_priloj\StreamerAndBufer\Streamer_Practik\Streamer_Practik\bin\Debug\net8.0\Streamer_Practik.pdb
+D:\C#\Developer_priloj\StreamerAndBufer\Streamer_Practik\Streamer_Practik\obj\Debug\net8.0\Streamer_Practik.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\Developer_priloj\StreamerAndBufer\Streamer_Practik\Streamer_Practik\obj\Debug\net8.0\Streamer_Practik.AssemblyInfoInputs.cache
+D:\C#\Developer_priloj\StreamerAndBufer\Streamer_Practik\Streamer_Practik\obj\Debug\net8.0\Streamer_Practik.AssemblyInfo.cs
+D:\C#\Developer_priloj\StreamerAndBufer\Streamer_Practik\Streamer_Practik\obj\Debug\net8.0\Streamer_Practik.csproj.CoreCompileInputs.cache
+D:\C#\Developer_priloj\StreamerAndBufer\Streamer_Practik\Streamer_Practik\obj\Debug\net8.0\Streamer_Practik.dll
+D:\C#\Developer_priloj\StreamerAndBufer\Streamer_Practik\Streamer_Practik\obj\Debug\net8.0\refint\Streamer_Practik.dll
+D:\C#\Developer_priloj\StreamerAndBufer\Streamer_Practik\Streamer_Practik\obj\Debug\net8.0\Streamer_Practik.pdb
+D:\C#\Developer_priloj\StreamerAndBufer\Streamer_Practik\Streamer_Practik\obj\Debug\net8.0\Streamer_Practik.genruntimeconfig.cache
+D:\C#\Developer_priloj\StreamerAndBufer\Streamer_Practik\Streamer_Practik\obj\Debug\net8.0\ref\Streamer_Practik.dll
+D:\C#\Developer_priloj\StreamerAndBufer\Streamer_Practik\Streamer_Practik\bin\Debug\net8.0\file.txt
